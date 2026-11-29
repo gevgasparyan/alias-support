@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 8,
+  "version": 9,
   "groups": [
     {"id":"fruits","name":"Մրգեր","words":[["խնձոր","food-apple"],"տանձ","ծիրան","դեղձ","նուռ","սալոր","սերկևիլ","թուզ","խուրմա","բանան","նարինջ","մանդարին",["խաղող","fruit-grapes"],"կեռաս",["բալ","fruit-cherries"],"կոկոս"]},
     {"id":"vegetables","name":"Բանջարեղեն","words":["լոլիկ","վարունգ",["գազար","carrot"],"կարտոֆիլ","սոխ","բադրիջան","կաղամբ","ճակնդեղ","դդում","բողկ","ծաղկակաղամբ","լոբի"]},
@@ -93,7 +93,7 @@
     "birds": {"label":"թռչուններ","icon":"bird"},
     "insects": {"label":"միջատներ","icon":"bee"},
     "sea": {"label":"ծովում","icon":"fish"},
-    "pets": {"label":"ընտանի կենդանիներ","icon":"dog"},
+    "pets": {"label":"ընտանի","icon":"dog"},
     "weather": {"label":"եղանակ","icon":"weather-partly-cloudy"},
     "mountains": {"label":"լեռներ","icon":"image-filter-hdr"},
     "flowers": {"label":"ծաղիկներ","icon":"flower"},
@@ -112,9 +112,9 @@
     "feelings": {"label":"զգացմունք","icon":"emoticon-happy"},
     "jobs": {"label":"աշխատանք","icon":"briefcase"},
     "jewelry": {"label":"զարդեր","icon":"diamond-stone"},
-    "instruments": {"label":"երաժշտություն","icon":"music"},
+    "instruments": {"label":"նվագարան","icon":"music"},
     "writers": {"label":"գրողներ","icon":"feather"},
-    "art": {"label":"նկարչություն","icon":"palette"},
+    "art": {"label":"արվեստ","icon":"palette"},
     "fairytale": {"label":"արքունիք","icon":"crown"},
     "fantasy": {"label":"հեքիաթներ","icon":"castle"},
     "games": {"label":"խաղեր","icon":"dice-multiple"},
@@ -134,7 +134,7 @@
     "metals": {"label":"մետաղներ","icon":"gold"},
     "nonmetals": {"label":"քիմիա","icon":"flask"},
     "subjects": {"label":"դասեր","icon":"school"},
-    "shapes": {"label":"պատկերներ","icon":"shape"},
+    "shapes": {"label":"ձևեր","icon":"shape"},
     "city": {"label":"քաղաքում","icon":"office-building"}
   },
   "families": [
