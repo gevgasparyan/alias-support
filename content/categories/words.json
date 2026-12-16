@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 17,
+  "version": 18,
   "groups": [
     {"id":"fruits","name":"Մրգեր","tier":1,"words":[["խնձոր","food-apple"],"տանձ","ծիրան","դեղձ","նուռ","սալոր","սերկևիլ","թուզ","խուրմա","բանան","նարինջ","մանդարին",["խաղող","fruit-grapes"],"կեռաս",["բալ","fruit-cherries"],"կոկոս","ձմերուկ","սեխ","կիտրոն","անանաս","կիվի","մանգո","ձիթապտուղ","արմավ"]},
     {"id":"vegetables","name":"Բանջարեղեն","tier":1,"words":["լոլիկ","վարունգ",["գազար","carrot"],"կարտոֆիլ","սոխ","բադրիջան","կաղամբ","ճակնդեղ","դդում","բողկ","ծաղկակաղամբ","լոբի","սխտոր","սպանախ","ոլոռ","բրոկկոլի","նեխուր","շաղգամ","բամիա","ծնեբեկ"]},
@@ -197,7 +197,12 @@
     {"id":"drawing_tools","name":"Գծագրական գործիքներ","tier":3,"words":["կարկին","անկյունաչափ","անկյունակ","տրաֆարետ","լեկալո"]},
     {"id":"radiation","name":"Ճառագայթման տեսակներ","tier":3,"words":["ալֆա","բետա","գամմա","ինֆրակարմիր","միկրոալիքային","ռենտգենյան","ռադիոալիքային"]},
     {"id":"health_metrics","name":"Առողջության ցուցանիշներ","tier":3,"words":["ճնշում","շաքար","զարկերակ","քաշ","սատուրացիա","ինսուլին","խոլեստերին","ջերմություն","հեմոգլոբին"]},
-    {"id":"jams","name":"Մուրաբաներ ու ջեմեր","tier":2,"words":["ջեմ","կոնֆիտյուր","դոնդող","մարմելադ","պովիդլո"]}
+    {"id":"jams","name":"Մուրաբաներ ու ջեմեր","tier":2,"words":["ջեմ","կոնֆիտյուր","դոնդող","մարմելադ","պովիդլո"]},
+    {"id":"universities","name":"Հայտնի համալսարաններ","tier":3,"words":["Քեմբրիջ","Հարվարդ","Օքսֆորդ","Փրինսթոն","Սորբոն","Սթենֆորդ","Յեյլ"]},
+    {"id":"nordic","name":"Սկանդինավյան երկրներ","tier":2,"words":["Դանիա","Ֆինլանդիա","Իսլանդիա","Նորվեգիա","Շվեդիա"]},
+    {"id":"ensembles","name":"Երաժշտական համույթներ","tier":3,"words":["սոլո","դուետ","տրիո","կվարտետ","կվինտետ","սեքստետ","օկտետ"]},
+    {"id":"emperors","name":"Հռոմեական կայսրեր","tier":4,"words":["Ավրելիոս","Կեսար","Կալիգուլա","Կլավդիոս","Ադրիանոս","Ներոն","Տիբերիոս","Տիտոս","Տրայանոս","Վեսպասիանոս"]},
+    {"id":"directors","name":"Կինոռեժիսորներ","tier":3,"words":["Ալմոդովար","Չապլին","Հիչքոք","Կուրոսավա","Նոլան","Սորենտինո","Տարկովսկի","Կուբրիկ","Սպիլբերգ","Գայ Ռիչի","Սկորսեզե"]}
   ],
   "symbols": {
     "fruits": {"label":"մրգեր","icon":"food-apple"},
@@ -313,7 +318,12 @@
     "radiation": {"label":"ճառագայթում","icon":"radioactive"},
     "health_metrics": {"label":"ցուցանիշներ","icon":"heart-pulse"},
     "jams": {"label":"ջեմեր","icon":"fruit-watermelon"},
-    "currencies": {"label":"արժույթներ","icon":"cash"}
+    "currencies": {"label":"արժույթներ","icon":"cash"},
+    "universities": {"label":"համալսարաններ","icon":"school-outline"},
+    "nordic": {"label":"Սկանդինավիա","icon":"snowflake-variant"},
+    "ensembles": {"label":"համույթներ","icon":"account-music"},
+    "emperors": {"label":"կայսրեր","icon":"crown"},
+    "directors": {"label":"ռեժիսորներ","icon":"movie-open"}
   },
   "families": [
     {"id":"fam_food","name":"Սնունդ","members":["fruits","vegetables","dishes","drinks","nuts","berries","sweets","spices","cereals","fast_food","breakfast","fish","soups","salads","sauces","cheeses","pasta","coffee","tropical_fruits","rice_dishes","jams","middle_east"]},
@@ -321,10 +331,10 @@
     {"id":"fam_nature","name":"Բնություն","members":["weather","mountains","flowers","trees","forest","waters","space","terrain","water_types","planets"]},
     {"id":"fam_home","name":"Տուն","members":["kitchen","furniture","devices","family","light","tools","house","bathroom","rooms","bedding","kitchen_appliances","homes","cleaning","home_security"]},
     {"id":"fam_person","name":"Մարդ","members":["body","clothes","feelings","jobs","jewelry","family","organs","makeup","life_stages","senses","bones","traits","eye_parts","muscles","health_metrics"]},
-    {"id":"fam_culture","name":"Մշակույթ","members":["instruments","writers","art","fairytale","fantasy","games","holidays","music_world","parts_of_speech","detective","sins"]},
+    {"id":"fam_culture","name":"Մշակույթ","members":["instruments","writers","art","fairytale","fantasy","games","holidays","music_world","parts_of_speech","detective","sins","universities","ensembles","directors"]},
     {"id":"fam_armenia","name":"Հայաստան","members":["cities","landmarks","dishes","writers","mountains","instruments"]},
     {"id":"fam_leisure","name":"Հանգիստ","members":["sports","games","travel","holidays","winter","winter_sports","island_resorts","medieval_sports","detective","music_world"]},
-    {"id":"fam_world","name":"Աշխարհ","members":["countries","capitals","travel","transport","city","currencies","island_resorts","city_areas","middle_east"]},
+    {"id":"fam_world","name":"Աշխարհ","members":["countries","capitals","travel","transport","city","currencies","island_resorts","city_areas","middle_east","universities","nordic"]},
     {"id":"fam_science","name":"Գիտություն","members":["metals","nonmetals","space","subjects","shapes","energy","planets","radiation","temp_scales","inventors","geometry_terms","trig","unit_prefixes","stars","solar_system"]}
   ]
 }
